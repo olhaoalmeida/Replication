@@ -24,7 +24,7 @@ import java.util.function.Supplier;
 public class BasicBlockLootTables extends BlockLootSubProvider {
     private final Supplier<List<Block>> blocksToProcess;
 
-    public BasicBlockLootTables(Supplier<List<Block>> blocksToProcess, HolderLookup.Provider provider) {
+    public BasicBlockLootTables(Supplier<List<Block>> blocksToProcess, net.minecraft.data.loot.LootTableSubProvider.Context provider) {
         super(new HashSet<>(), FeatureFlags.REGISTRY.allFlags(), provider);
         this.blocksToProcess = blocksToProcess;
     }

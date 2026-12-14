@@ -87,7 +87,7 @@ public class BasicItem extends Item {
 
         public boolean isDown() {
             for (int key : keys)
-                if (com.mojang.blaze3d.platform.InputConstants.isKeyDown(Minecraft.getInstance().getWindow(), key)) //Main windows
+                if (com.mojang.blaze3d.platform.InputConstants.isKeyDown(key)) //Main windows
                     return true;
             return false;
         }
