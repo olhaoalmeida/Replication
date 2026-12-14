@@ -1,3 +1,11 @@
-net.minecraft.world.level.storage.loot.providers.number.ints.ConstantValue
-net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue
-net.minecraft.world.level.storage.loot.LootPool$Builder
+com.mojang.blaze3d.vertex.PoseStack
+net.minecraft.client.renderer.Sheets
+net.minecraft.client.Minecraft
+net.minecraft.world.entity.LivingEntity
+net.minecraft.client.gui.components.EditBox
+net.minecraft.util.context.ContextMap$Builder
+net.minecraft.client.renderer.SubmitNodeCollector
+net.minecraft.client.renderer.RenderPipelines
+net.minecraft.client.gui.components.Button
+net.minecraft.world.item.crafting.display.SlotDisplay$ResolutionContext
+net.minecraft.world.item.ItemStackTemplate
