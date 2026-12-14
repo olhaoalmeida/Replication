@@ -1,0 +1,10 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:dragon_head",
+  "matter": [
+    {
+      "type": "replication:organic",
+      "amount": 8.0
+    }
+  ]
+}

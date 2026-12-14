@@ -1,0 +1,10 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:grass_block",
+  "matter": [
+    {
+      "type": "replication:organic",
+      "amount": 4.0
+    }
+  ]
+}

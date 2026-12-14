@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "replication:memory_chip"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "I": "replication:replica_ingot",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " RI",
+    "RIG",
+    "IG "
+  ],
+  "result": {
+    "id": "replication:memory_chip"
+  }
+}

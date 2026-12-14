@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "replication:disintegrator"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "#c:glass_blocks",
+    "I": "replication:replica_ingot",
+    "T": "replication:matter_tank"
+  },
+  "pattern": [
+    "ITG",
+    "ITG",
+    "III"
+  ],
+  "result": {
+    "id": "replication:disintegrator"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "replication:matter_value",
+  "input": "#c:stones",
+  "matter": [
+    {
+      "type": "replication:earth",
+      "amount": 2.0
+    }
+  ]
+}

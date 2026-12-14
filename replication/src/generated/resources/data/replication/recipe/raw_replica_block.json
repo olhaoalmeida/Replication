@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica",
+    "replication:raw_replica"
+  ],
+  "result": {
+    "id": "replication:raw_replica_block"
+  }
+}

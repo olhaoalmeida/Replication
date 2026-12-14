@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "#c:music_discs",
+  "matter": [
+    {
+      "type": "replication:precious",
+      "amount": 3.3
+    },
+    {
+      "type": "replication:quantum",
+      "amount": 1.0
+    }
+  ]
+}

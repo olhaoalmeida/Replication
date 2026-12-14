@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "subfacing=east": {
+      "model": "replication:block/identification_chamber",
+      "y": 90
+    },
+    "subfacing=north": {
+      "model": "replication:block/identification_chamber"
+    },
+    "subfacing=south": {
+      "model": "replication:block/identification_chamber",
+      "y": 180
+    },
+    "subfacing=west": {
+      "model": "replication:block/identification_chamber",
+      "y": 270
+    }
+  }
+}

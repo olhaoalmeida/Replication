@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:bone",
+  "matter": [
+    {
+      "type": "replication:living",
+      "amount": 3.0
+    },
+    {
+      "type": "replication:organic",
+      "amount": 3.0
+    }
+  ]
+}

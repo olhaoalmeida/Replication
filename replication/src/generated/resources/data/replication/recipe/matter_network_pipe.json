@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "replication:matter_network_pipe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "replication:replica_ingot",
+    "P": "#c:glass_panes",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "PPP",
+    "IRI",
+    "PPP"
+  ],
+  "result": {
+    "count": 8,
+    "id": "replication:matter_network_pipe"
+  }
+}

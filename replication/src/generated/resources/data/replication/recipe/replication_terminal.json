@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "replication:replication_terminal"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "I": "replication:replica_ingot",
+    "P": "#c:glass_panes"
+  },
+  "pattern": [
+    "III",
+    "IDP",
+    "IDI"
+  ],
+  "result": {
+    "id": "replication:replication_terminal"
+  }
+}

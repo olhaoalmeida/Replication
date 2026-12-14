@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "#c:mushrooms",
+  "matter": [
+    {
+      "type": "replication:earth",
+      "amount": 2.0
+    },
+    {
+      "type": "replication:living",
+      "amount": 2.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "replication:matter_network_pipe",
+    "replication:replicator",
+    "replication:identification_chamber",
+    "replication:disintegrator",
+    "replication:matter_tank",
+    "replication:replication_terminal",
+    "replication:chip_storage",
+    "replication:creative_matter_tank",
+    "replication:deepslate_replica_ore",
+    "replication:replica_block",
+    "replication:raw_replica_block"
+  ]
+}

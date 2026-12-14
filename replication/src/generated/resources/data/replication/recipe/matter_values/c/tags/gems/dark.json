@@ -1,0 +1,10 @@
+{
+  "type": "replication:matter_value",
+  "input": "#c:gems/dark",
+  "matter": [
+    {
+      "type": "replication:precious",
+      "amount": 24.0
+    }
+  ]
+}

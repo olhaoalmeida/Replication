@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:gold_ingot",
+  "matter": [
+    {
+      "type": "replication:metallic",
+      "amount": 9.0
+    },
+    {
+      "type": "replication:precious",
+      "amount": 18.0
+    }
+  ]
+}

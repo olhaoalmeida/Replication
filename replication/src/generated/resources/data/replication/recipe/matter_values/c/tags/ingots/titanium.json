@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "#c:ingots/titanium",
+  "matter": [
+    {
+      "type": "replication:metallic",
+      "amount": 9.0
+    },
+    {
+      "type": "replication:precious",
+      "amount": 9.0
+    }
+  ]
+}

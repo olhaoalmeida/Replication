@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:exposed_copper",
+  "matter": [
+    {
+      "type": "replication:precious",
+      "amount": 8.0
+    },
+    {
+      "type": "replication:metallic",
+      "amount": 8.0
+    }
+  ]
+}

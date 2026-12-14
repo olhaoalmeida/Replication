@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:cocoa_beans",
+  "matter": [
+    {
+      "type": "replication:organic",
+      "amount": 1.0
+    },
+    {
+      "type": "replication:earth",
+      "amount": 1.0
+    }
+  ]
+}

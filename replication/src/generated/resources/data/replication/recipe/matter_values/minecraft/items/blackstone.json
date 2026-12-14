@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:blackstone",
+  "matter": [
+    {
+      "type": "replication:earth",
+      "amount": 1.0
+    },
+    {
+      "type": "replication:nether",
+      "amount": 1.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:enchanted_golden_apple",
+  "matter": [
+    {
+      "type": "replication:living",
+      "amount": 4.0
+    },
+    {
+      "type": "replication:precious",
+      "amount": 648.0
+    }
+  ]
+}

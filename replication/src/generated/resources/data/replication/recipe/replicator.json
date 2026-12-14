@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "replication:replicator"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "replication:replica_ingot",
+    "M": "#c:ingots/iron",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "IP ",
+    "IRM",
+    "III"
+  ],
+  "result": {
+    "id": "replication:replicator"
+  }
+}

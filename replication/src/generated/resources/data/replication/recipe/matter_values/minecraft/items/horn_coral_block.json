@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:horn_coral_block",
+  "matter": [
+    {
+      "type": "replication:organic",
+      "amount": 6.0
+    },
+    {
+      "type": "replication:living",
+      "amount": 4.0
+    }
+  ]
+}

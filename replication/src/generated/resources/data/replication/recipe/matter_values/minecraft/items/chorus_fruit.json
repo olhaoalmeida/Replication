@@ -1,0 +1,14 @@
+{
+  "type": "replication:matter_value",
+  "input": "minecraft:chorus_fruit",
+  "matter": [
+    {
+      "type": "replication:living",
+      "amount": 2.0
+    },
+    {
+      "type": "replication:ender",
+      "amount": 8.0
+    }
+  ]
+}
