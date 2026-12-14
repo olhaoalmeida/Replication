@@ -18,7 +18,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
 import org.apache.commons.lang3.StringUtils;
-import org.lwjgl.glfw.GLFW;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
@@ -74,9 +73,9 @@ public class BasicItem extends Item {
     }
 
     public enum Key implements StringRepresentable {
-        SHIFT(GLFW.GLFW_KEY_RIGHT_SHIFT, GLFW.GLFW_KEY_LEFT_SHIFT),
-        CTRL(GLFW.GLFW_KEY_RIGHT_CONTROL, GLFW.GLFW_KEY_LEFT_CONTROL),
-        ALT(GLFW.GLFW_KEY_RIGHT_ALT, GLFW.GLFW_KEY_LEFT_ALT);
+        SHIFT(com.mojang.blaze3d.platform.InputConstants.KEY_RSHIFT, com.mojang.blaze3d.platform.InputConstants.KEY_LSHIFT),
+        CTRL(com.mojang.blaze3d.platform.InputConstants.KEY_RCONTROL, com.mojang.blaze3d.platform.InputConstants.KEY_LCONTROL),
+        ALT(com.mojang.blaze3d.platform.InputConstants.KEY_RALT, com.mojang.blaze3d.platform.InputConstants.KEY_LALT);
 
         final String name;
         final int[] keys;
@@ -88,7 +87,7 @@ public class BasicItem extends Item {
 
         public boolean isDown() {
             for (int key : keys)
-                if (GLFW.glfwGetKey(Minecraft.getInstance().getWindow().handle(), key) == GLFW.GLFW_PRESS) //Main windows
+                if (com.mojang.blaze3d.platform.InputConstants.isKeyDown(Minecraft.getInstance().getWindow(), key)) //Main windows
                     return true;
             return false;
         }

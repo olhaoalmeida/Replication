@@ -120,7 +120,7 @@ public class AssetTestTile extends PoweredTile<AssetTestTile>{
 
     @Override
     public int getTitleColor() {
-        return ChatFormatting.RED.getColor();
+        return net.minecraft.util.CommonColors.RED;
     }
 
     @Override

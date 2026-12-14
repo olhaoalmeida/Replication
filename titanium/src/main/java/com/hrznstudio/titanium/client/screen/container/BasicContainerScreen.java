@@ -25,7 +25,6 @@ import net.minecraft.client.input.KeyEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.AbstractContainerMenu;
-import org.lwjgl.glfw.GLFW;
 
 import javax.annotation.Nonnull;
 import java.util.ArrayList;
@@ -119,7 +118,7 @@ public class BasicContainerScreen<T extends AbstractContainerMenu> extends Abstr
                         return true;
                     }
                     if (widget.isFocused()) {
-                        if (event.scancode() == 18) {
+                        if (event.key() == 69) {
                             return true;
                         }
                     }
@@ -130,8 +129,8 @@ public class BasicContainerScreen<T extends AbstractContainerMenu> extends Abstr
     }
 
     private void checkForMouseDrag(int mouseX, int mouseY) {
-        int pressedButton = GLFW.glfwGetMouseButton(Minecraft.getInstance().getWindow().handle(), GLFW.GLFW_MOUSE_BUTTON_LEFT);
-        if (pressedButton == GLFW.GLFW_PRESS) {//Main Window
+        int pressedButton = Minecraft.getInstance().mouseHandler.isLeftPressed() ? 1 : 0;
+        if (pressedButton == 1) {//Main Window
             if (!this.isMouseDragging) {
                 this.isMouseDragging = true;
             } else {
@@ -198,7 +197,7 @@ public class BasicContainerScreen<T extends AbstractContainerMenu> extends Abstr
         if (container instanceof BasicAddonContainer addonContainer) {
             return addonContainer.getTitleColorFromProvider();
         }
-        return ChatFormatting.DARK_GRAY.getColor();
+        return net.minecraft.util.CommonColors.DARK_GRAY;
     }
 
     public float getTitleX(float xCenter) {

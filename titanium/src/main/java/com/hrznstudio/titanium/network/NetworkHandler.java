@@ -74,7 +74,7 @@ public class NetworkHandler {
 
     public void sendToNearby(Level world, BlockPos pos, int distance, Message message) {
         if (world instanceof ServerLevel serverLevel) {
-            var centre = pos.getCenter();
+            var centre = net.minecraft.world.phys.Vec3.atCenterOf(pos);
             PacketDistributor.sendToPlayersNear(serverLevel, null, centre.x, centre.y, centre.z, distance, wrap(message));
         }
     }

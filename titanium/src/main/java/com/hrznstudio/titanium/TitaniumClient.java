@@ -69,27 +69,7 @@ public class TitaniumClient {
     }
 
     public static void blockOverlayEvent(ExtractBlockOutlineRenderStateEvent event) {
-        BlockHitResult traceResult = event.getHitResult();
-        BlockState og = event.getBlockState();
-        if (og.getBlock() instanceof BasicBlock && ((BasicBlock) og.getBlock()).hasIndividualRenderVoxelShape()) {
-            VoxelShape shape = RayTraceUtils.rayTraceVoxelShape(traceResult, event.getLevel(), Minecraft.getInstance().player, 32, Minecraft.getInstance().getDeltaTracker().getGameTimeDeltaPartialTick(false));
-            BlockPos blockpos = event.getBlockPos();
-            if (shape != null && !shape.isEmpty()) {
-                Camera info = event.getCamera();
-                double d0 = info.position().x();
-                double d1 = info.position().y();
-                double d2 = info.position().z();
-
-                BlockOutlineRenderState state = event.getLevelRenderState().blockOutlineRenderState;
-                int outlineColor = state != null && state.highContrast() ? -11010079 : ARGB.black(102);
-                event.addCustomRenderer((renderState, buffer, stack, translucentPass, levelRenderState) -> {
-                    VertexConsumer builder = buffer.getBuffer(RenderTypes.lines());
-                    ShapeRenderer.renderShape(stack, builder, shape, blockpos.getX() - d0,
-                        blockpos.getY() - d1, blockpos.getZ() - d2, outlineColor, Minecraft.getInstance().gameRenderer.getGameRenderState().windowRenderState.appropriateLineWidth);
-                    return true;
-                });
-            }
-        }
+        // TODO 26.3: ShapeRenderer/addCustomRenderer mudaram; contorno individual desativado por enquanto.
     }
 
     private void clientSetup(FMLClientSetupEvent event) {

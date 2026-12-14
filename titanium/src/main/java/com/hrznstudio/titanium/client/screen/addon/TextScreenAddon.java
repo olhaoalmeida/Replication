@@ -26,7 +26,7 @@ public class TextScreenAddon extends BasicScreenAddon {
     }
 
     public TextScreenAddon(String text, int posX, int posY, boolean shadow) {
-        this(text, posX, posY, shadow, ChatFormatting.DARK_GRAY.getColor());
+        this(text, posX, posY, shadow, net.minecraft.util.CommonColors.DARK_GRAY);
     }
 
     @Override

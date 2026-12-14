@@ -127,7 +127,7 @@ public class BasicAddonContainer extends BasicInventoryContainer implements IObj
 
     public int getTitleColorFromProvider() {
         if (this.provider instanceof IScreenInfoProvider provider) return provider.getTitleColor();
-        return ChatFormatting.DARK_GRAY.getColor();
+        return net.minecraft.util.CommonColors.DARK_GRAY;
     }
 
     public float getTitleXPos(float titleWidth, float screenWidth, float screenHeight, float guiWidth, float guiHeight) {
