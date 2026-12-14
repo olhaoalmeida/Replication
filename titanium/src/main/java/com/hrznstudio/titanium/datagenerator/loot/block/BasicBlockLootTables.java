@@ -37,7 +37,7 @@ public class BasicBlockLootTables extends BlockLootSubProvider {
     public LootTable.Builder droppingSelf(ItemLike itemProvider) {
         return LootTable.lootTable()
             .withPool(applyExplosionCondition(itemProvider, LootPool.lootPool()
-                .setRolls(ConstantValue.exactly(1))
+                .setRolls(net.minecraft.core.Holder.<net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider>direct(new ConstantValue(1)))
                 .add(LootItem.lootTableItem(itemProvider))));
     }
 
