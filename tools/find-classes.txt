@@ -1,0 +1,14 @@
+/InventoryChangeTrigger\.class
+/ItemPredicate\.class
+/Tuple\.class
+/ShapeRenderer\.class
+/ConstantValue\.class
+/LootTableProvider\.class
+/ModConfig\.class
+/CommonColors\.class
+/ARGB\.class
+/PushReaction\.class
+/ScreenEvent\.class
+/KeyEvent\.class
+/MultiBufferSource\.class
+/GlobalPos\.class

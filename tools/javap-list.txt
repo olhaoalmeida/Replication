@@ -1,0 +1,9 @@
+net.neoforged.neoforge.common.ModConfigSpec
+net.neoforged.fml.config.ModConfig$Type
+net.minecraft.client.gui.components.AbstractWidget
+net.minecraft.client.gui.components.events.GuiEventListener
+net.minecraft.client.input.KeyEvent
+net.minecraft.client.gui.GuiGraphicsExtractor
+net.minecraft.data.loot.LootTableProvider
+net.minecraft.world.level.block.state.BlockBehaviour$Properties
+net.minecraft.world.level.material.PushReaction
