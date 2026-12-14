@@ -1,7 +1,3 @@
-net.minecraft.data.loot.BlockLootSubProvider
-net.minecraft.data.loot.BlockLootSubProvider$Context
-net.minecraft.data.loot.LootTableProvider$SubProviderEntry
-net.minecraft.data.loot.LootTableSubProvider
-com.mojang.blaze3d.platform.InputConstants
-net.minecraft.client.MouseHandler
-net.minecraft.client.gui.components.AbstractWidget
+net.minecraft.world.level.storage.loot.providers.number.ints.ConstantValue
+net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue
+net.minecraft.world.level.storage.loot.LootPool$Builder
