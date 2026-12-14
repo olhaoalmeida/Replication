@@ -230,17 +230,9 @@ public class Replication extends ModuleController {
     }
 
     @Override
+    // TODO 26.3: datagen desativada (providers em build.gradle excluidos); resources ja estao em src/generated.
     public void addDataProvider(GatherDataEvent event) {
         super.addDataProvider(event);
-        List<Block> blocks = BuiltInRegistries.BLOCK.stream().filter(block -> BuiltInRegistries.BLOCK.getKey(block).getNamespace().equals(MOD_ID)).toList();
-        if (event instanceof GatherDataEvent.Client) {
-            event.addProvider(new RepBlockstateProvider(event.getGenerator(), MOD_ID));
-            event.addProvider(new RepLangItemProvider(event.getGenerator(), MOD_ID, "en_us", blocks));
-        }
-        event.addProvider(new ReplicationLootTableDataProvider(event.getGenerator(), () -> blocks, event.getLookupProvider()));
-        var blockTags = event.addProvider(new ReplicationBlockTagsProvider(event.getGenerator().getPackOutput(), event.getLookupProvider(), MOD_ID, blocks));
-        event.addProvider(new ReplicationItemTagsProvider(event.getGenerator().getPackOutput(), event.getLookupProvider(), blockTags.contentsGetter(), MOD_ID));
-        event.addProvider(new ReplicationRecipesProvider.Runner(event.getGenerator(), () -> blocks, event.getLookupProvider()));
     }
 
     public enum AuraType {

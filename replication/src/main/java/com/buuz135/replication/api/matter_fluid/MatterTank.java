@@ -3,7 +3,7 @@ package com.buuz135.replication.api.matter_fluid;
 import com.hrznstudio.titanium.nbthandler.INBTSerializable;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
-import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import com.buuz135.replication.api.matter_fluid.IFluidHandler;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.function.BooleanSupplier;

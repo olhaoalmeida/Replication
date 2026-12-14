@@ -13,7 +13,7 @@ import com.hrznstudio.titanium.container.addon.IContainerAddonProvider;
 import com.hrznstudio.titanium.nbthandler.INBTSerializable;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
-import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import com.buuz135.replication.api.matter_fluid.IFluidHandler;
 
 import javax.annotation.Nonnull;
 import java.util.ArrayList;

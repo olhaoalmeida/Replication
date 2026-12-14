@@ -1,6 +1,6 @@
 package com.buuz135.replication.api.matter_fluid;
 
-import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import com.buuz135.replication.api.matter_fluid.IFluidHandler;
 import org.jetbrains.annotations.NotNull;
 
 

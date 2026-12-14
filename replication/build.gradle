@@ -115,5 +115,5 @@ idea {
     }
 }
 
-sourceSets.main.java.exclude '**/integration/kubejs/**', '**/compat/jade/**', '**/compat/JadePlugin.java', '**/compat/JEICompat.java', '**/compat/jei/**' // TODO 26.3: integracoes opcionais
+sourceSets.main.java.exclude '**/data/Rep*Provider.java', '**/data/ReplicationBlockTagsProvider.java', '**/data/ReplicationItemTagsProvider.java', '**/data/ReplicationLootTableDataProvider.java', '**/data/ReplicationRecipesProvider.java', '**/data/MatterValueDataProvider.java', '**/integration/kubejs/**', '**/compat/jade/**', '**/compat/JadePlugin.java', '**/compat/JEICompat.java', '**/compat/jei/**' // TODO 26.3: integracoes opcionais
 sourceSets.main.resources.exclude 'META-INF/services/dev.latvian.mods.kubejs.KubeJSPlugin', 'kubejs.plugins.txt'
