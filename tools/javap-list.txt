@@ -1,9 +1,7 @@
-net.neoforged.neoforge.common.ModConfigSpec
-net.neoforged.fml.config.ModConfig$Type
+net.minecraft.data.loot.BlockLootSubProvider
+net.minecraft.data.loot.BlockLootSubProvider$Context
+net.minecraft.data.loot.LootTableProvider$SubProviderEntry
+net.minecraft.data.loot.LootTableSubProvider
+com.mojang.blaze3d.platform.InputConstants
+net.minecraft.client.MouseHandler
 net.minecraft.client.gui.components.AbstractWidget
-net.minecraft.client.gui.components.events.GuiEventListener
-net.minecraft.client.input.KeyEvent
-net.minecraft.client.gui.GuiGraphicsExtractor
-net.minecraft.data.loot.LootTableProvider
-net.minecraft.world.level.block.state.BlockBehaviour$Properties
-net.minecraft.world.level.material.PushReaction
