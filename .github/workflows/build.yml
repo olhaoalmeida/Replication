@@ -16,18 +16,18 @@ jobs:
       - name: Build
         run: |
           set +e
-          ./gradlew --no-daemon :titanium:build --stacktrace > build.log 2>&1
+          ./gradlew --no-daemon build --stacktrace > build.log 2>&1
           echo "exit=$?" >> build.log
           tail -30 build.log
       - name: Resumo
         run: |
           grep -E "error:|warning: \[|Could not" build.log | sed -E 's|.*//src/main/java/||' > errors.txt || true
           wc -l errors.txt
-          cp titanium/build/libs/*.jar . 2>/dev/null || true
+          cp titanium/build/libs/*.jar replication/build/libs/*.jar . 2>/dev/null 2>/dev/null || true
       - name: Publicar
         run: |
           git config user.name ci; git config user.email ci@x
           git checkout --orphan ci-build
           git rm -rf -q --cached . >/dev/null
-          git add -f build.log errors.txt titanium-*.jar 2>/dev/null || git add -f build.log errors.txt
+          git add -f build.log errors.txt titanium-*.jar Replication-*.jar Replication-*.jar 2>/dev/null || git add -f build.log errors.txt
           git commit -qm "ci build" && git push -f origin ci-build

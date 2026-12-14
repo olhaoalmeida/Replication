@@ -29,10 +29,10 @@ displayName = "Replication" #mandatory
 # A text field displayed in the mod UI
 #credits="Thanks for this example mod goes to Java" #optional
 # A text field displayed in the mod UI
-authors = "Buuz135, Rid" #optional
+authors = "Buuz135, Rid, Almeida (port 26.3)" #optional
 # The description text for the mod (multi line!) (#mandatory)
 description = '''
-
+[Unofficial port to 26.3 by Almeida, version 0.1, based on Replication 26.1.2 (1.2.9)]
 '''
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 
@@ -40,20 +40,20 @@ description = '''
 [[dependencies.replication]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.1.2.94,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.replication]]
 modId = "minecraft"
 type = "required"
 # This version range declares a minimum of the current minecraft version up to but not including the next major version
-versionRange = "[26.1.2]"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.replication]]
 modId = "titanium"
 type = "required"
 # This version range declares a minimum of the current minecraft version up to but not including the next major version
-versionRange = "[4.0.8,)"
+versionRange = "[0.1,)"
 ordering = "NONE"
 side = "BOTH"
