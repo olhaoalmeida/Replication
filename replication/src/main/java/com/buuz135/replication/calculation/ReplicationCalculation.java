@@ -89,7 +89,7 @@ public class ReplicationCalculation {
         SORTED_CALCULATION_REFERENCE = new HashMap<Item, CalculationReference>();
         time = System.currentTimeMillis();
         var ignoredRecipes = ReplicationConfig.RecipeCalculation.IGNORED_RECIPE_MODS.stream().map(String::toLowerCase).collect(Collectors.toSet());
-        var displayContext = new ContextMap.Builder().withParameter(SlotDisplayContext.REGISTRIES, registryAccess).create(SlotDisplayContext.CONTEXT);
+        var displayContext = ContextMap.builder().with(SlotDisplayContext.REGISTRIES, registryAccess).create(SlotDisplayContext.CONTEXT);
         for (RecipeHolder<?> recipe : recipeManager.getRecipes()) {
             if (recipe.value().getType() != RecipeType.CRAFTING && recipe.value().getType() != RecipeType.SMELTING)
                 continue;

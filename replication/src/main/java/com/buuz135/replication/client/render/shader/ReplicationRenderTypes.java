@@ -28,7 +28,7 @@ public final class ReplicationRenderTypes {
     }
 
     private static RenderPipeline createPipeline(String name, BlendFunction blendFunction) {
-        return RenderPipeline.builder(RenderPipelines.MATRICES_PROJECTION_SNIPPET, RenderPipelines.GLOBALS_SNIPPET)
+        return RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET, RenderPipelines.GLOBALS_SNIPPET)
                 .withLocation(Identifier.fromNamespaceAndPath(Replication.MOD_ID, "pipeline/" + name))
                 .withVertexShader(SHADER)
                 .withFragmentShader(SHADER)
