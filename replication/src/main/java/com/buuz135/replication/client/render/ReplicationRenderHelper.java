@@ -15,13 +15,13 @@ final class ReplicationRenderHelper {
     static void rotate(PoseStack poseStack, Direction facing) {
         if (facing == Direction.EAST) {
             poseStack.translate(1, 0, 0);
-            poseStack.mulPose(Axis.YP.rotationDegrees(-90));
+            poseStack.rotateDegrees(Axis.YP, -90);
         } else if (facing == Direction.SOUTH) {
             poseStack.translate(1, 0, 1);
-            poseStack.mulPose(Axis.YP.rotationDegrees(-180));
+            poseStack.rotateDegrees(Axis.YP, -180);
         } else if (facing == Direction.WEST) {
             poseStack.translate(0, 0, 1);
-            poseStack.mulPose(Axis.YP.rotationDegrees(90));
+            poseStack.rotateDegrees(Axis.YP, 90);
         }
     }
 

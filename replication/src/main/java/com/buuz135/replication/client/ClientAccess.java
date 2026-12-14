@@ -19,19 +19,19 @@ public final class ClientAccess {
     }
 
     public static void refreshTasks() {
-        if (Minecraft.getInstance().screen instanceof ReplicationTerminalScreen terminalScreen) {
+        if (Minecraft.getInstance().gui.screen() instanceof ReplicationTerminalScreen terminalScreen) {
             terminalScreen.refreshTasks();
         }
     }
 
     public static void refreshPatterns() {
-        if (Minecraft.getInstance().screen instanceof ReplicationTerminalScreen terminalScreen) {
+        if (Minecraft.getInstance().gui.screen() instanceof ReplicationTerminalScreen terminalScreen) {
             terminalScreen.refreshPatterns();
         }
     }
 
     public static void refreshTanks() {
-        if (Minecraft.getInstance().screen instanceof ReplicationTerminalScreen terminalScreen) {
+        if (Minecraft.getInstance().gui.screen() instanceof ReplicationTerminalScreen terminalScreen) {
             terminalScreen.refreshTanks();
         }
     }

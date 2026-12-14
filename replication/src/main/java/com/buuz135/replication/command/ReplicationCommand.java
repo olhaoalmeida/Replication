@@ -22,7 +22,6 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SpawnEggItem;
-import net.neoforged.neoforge.items.ItemHandlerHelper;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -112,7 +111,7 @@ public class ReplicationCommand {
                 tag.put("Item", ItemStackSerialization.save(context.getSource().registryAccess(), mainStack));
                 tag.putDouble("Progress", context.getArgument("progress", Double.class));
                 blueprint.set(ReplicationAttachments.BLUEPRINT, tag);
-                ItemHandlerHelper.giveItemToPlayer(context.getSource().getPlayerOrException(), blueprint, 0);
+                { var giveTo = context.getSource().getPlayerOrException(); if (!giveTo.getInventory().add(blueprint)) giveTo.drop(blueprint, false); }
             }
         } catch (CommandSyntaxException e) {
             throw new RuntimeException(e);

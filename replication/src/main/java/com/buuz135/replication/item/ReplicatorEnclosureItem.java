@@ -24,7 +24,6 @@ public class ReplicatorEnclosureItem extends ReplicationItem {
         if (blockstate.getBlock() instanceof ReplicatorBlock && !blockstate.getValue(ReplicatorBlock.HAS_ENCLOSURE)) {
             context.getLevel().setBlockAndUpdate(context.getClickedPos(), blockstate.setValue(ReplicatorBlock.HAS_ENCLOSURE, true));
             context.getItemInHand().shrink(1);
-            context.getPlayer().swing(context.getHand());
             return InteractionResult.CONSUME;
         }
         return super.useOn(context);

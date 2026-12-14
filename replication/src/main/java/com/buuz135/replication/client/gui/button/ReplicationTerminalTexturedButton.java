@@ -26,7 +26,6 @@ public class ReplicationTerminalTexturedButton extends Button {
         this.textureY = textureY;
         this.hoveredTextureX = hoveredTextureX;
         this.hoveredTextureY = hoveredTextureY;
-        setFGColor(0xFF72E567);
     }
 
     @Override

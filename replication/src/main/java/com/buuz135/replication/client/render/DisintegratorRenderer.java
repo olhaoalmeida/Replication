@@ -66,9 +66,9 @@ public class DisintegratorRenderer implements BlockEntityRenderer<DisintegratorB
         poseStack.translate(0.5, 0.505, 0.38);
         poseStack.pushPose();
         poseStack.translate(0, -0.505, 0);
-        poseStack.mulPose(Axis.YP.rotationDegrees(state.bladeRotation));
+        poseStack.rotateDegrees(Axis.YP, state.bladeRotation);
         if (blade != null) {
-            submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockSheet(), List.of(blade), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
+            submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockItemSheet(), List.of(blade), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
         }
         poseStack.popPose();
         for (int slot = 0; slot < state.items.size(); slot++) {
@@ -77,9 +77,9 @@ public class DisintegratorRenderer implements BlockEntityRenderer<DisintegratorB
                 continue;
             }
             poseStack.pushPose();
-            poseStack.mulPose(Axis.YP.rotationDegrees(120F * slot));
-            poseStack.mulPose(Axis.YP.rotationDegrees(state.bladeRotation));
-            poseStack.mulPose(Axis.ZP.rotationDegrees(state.itemRotation + 120F * (slot + 1)));
+            poseStack.rotateDegrees(Axis.YP, 120F * slot);
+            poseStack.rotateDegrees(Axis.YP, state.bladeRotation);
+            poseStack.rotateDegrees(Axis.ZP, state.itemRotation + 120F * (slot + 1));
             poseStack.translate(0, -0.05, -0.2);
             float scale = item.usesBlockLight() ? 0.475F : 0.3F;
             poseStack.scale(scale, scale, scale);

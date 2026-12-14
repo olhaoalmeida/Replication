@@ -57,7 +57,7 @@ public class ChipStorageRenderer implements BlockEntityRenderer<ChipStorageBlock
         ReplicationRenderHelper.rotate(poseStack, state.facing);
         for (int slot = 0; slot < state.occupied.length && slot < chipModels.size(); slot++) {
             if (state.occupied[slot]) {
-                submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockSheet(), List.of(chipModels.get(slot)), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
+                submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockItemSheet(), List.of(chipModels.get(slot)), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
             }
         }
         poseStack.popPose();

@@ -28,7 +28,6 @@ import com.hrznstudio.titanium.reward.RewardGiver;
 import com.hrznstudio.titanium.reward.RewardManager;
 import com.hrznstudio.titanium.tab.TitaniumTab;
 import com.hrznstudio.titanium.util.ItemStackSerialization;
-import guideme.Guide;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
@@ -216,8 +215,7 @@ public class Replication extends ModuleController {
 
         ReplicationCalculation.init();
 
-        if (FMLEnvironment.getDist() == Dist.CLIENT && ModList.get().isLoaded("guideme")) {
-            Guide.builder(Identifier.parse("replication:main")).build();
+        if (false) { // TODO 26.3: integracao GuideME desativada
         }
 
         RewardGiver giver = RewardManager.get().getGiver(UUID.fromString("d28b7061-fb92-4064-90fb-7e02b95a72a6"), "Buuz135");

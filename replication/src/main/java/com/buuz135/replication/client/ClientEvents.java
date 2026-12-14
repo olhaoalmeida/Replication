@@ -44,9 +44,9 @@ public class ClientEvents {
             if (compound == null || compound.getValues().isEmpty()) {
                 return;
             }
-            boolean shiftDown = InputConstants.isKeyDown(Minecraft.getInstance().getWindow(), InputConstants.KEY_LSHIFT)
-                    || InputConstants.isKeyDown(Minecraft.getInstance().getWindow(), InputConstants.KEY_RSHIFT);
-            if ((ReplicationConfig.Client.SHOW_MATTER_TOOLTIP_VALUES_OUTSIDE_TERMINAL && shiftDown) || Minecraft.getInstance().screen instanceof ReplicationTerminalScreen) {
+            boolean shiftDown = InputConstants.isKeyDown(InputConstants.KEY_LSHIFT)
+                    || InputConstants.isKeyDown(InputConstants.KEY_RSHIFT);
+            if ((ReplicationConfig.Client.SHOW_MATTER_TOOLTIP_VALUES_OUTSIDE_TERMINAL && shiftDown) || Minecraft.getInstance().gui.screen() instanceof ReplicationTerminalScreen) {
                 event.getTooltipElements().add(Either.right(new MatterTooltipComponent(compound)));
             } else if (ReplicationConfig.Client.SHOW_PRESS_SHIFT_TEXT) {
                 event.getTooltipElements().add(Either.left(Component.translatable("tooltip.replication.matter_value", Component.literal("Shift").withStyle(ChatFormatting.YELLOW)).withStyle(ChatFormatting.GRAY)));

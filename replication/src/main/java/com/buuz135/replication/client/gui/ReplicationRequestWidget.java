@@ -37,7 +37,6 @@ public class ReplicationRequestWidget extends AbstractWidget {
         this.amountBox.setBordered(false);
         this.amountBox.setTextColor(0xff72e567);
         this.amountBox.setValue("1");
-        this.amountBox.setFilter(value -> value.isEmpty() || value.chars().allMatch(Character::isDigit));
         widgets.add(amountBox);
         int[] amounts = {1, 8, 16, 64};
         for (int index = 0; index < amounts.length; index++) {

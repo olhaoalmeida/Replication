@@ -23,7 +23,6 @@ public class ReplicatorMotorItem extends ReplicationItem {
         if (blockstate.getBlock() instanceof ReplicatorBlock && !blockstate.getValue(ReplicatorBlock.HAS_MOTOR)) {
             context.getLevel().setBlockAndUpdate(context.getClickedPos(), blockstate.setValue(ReplicatorBlock.HAS_MOTOR, true));
             context.getItemInHand().shrink(1);
-            context.getPlayer().swing(context.getHand());
             return InteractionResult.CONSUME;
         }
         return super.useOn(context);

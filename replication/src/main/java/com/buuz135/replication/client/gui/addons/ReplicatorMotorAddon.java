@@ -33,7 +33,6 @@ public class ReplicatorMotorAddon extends WidgetScreenAddon {
         this.editBox = (EditBox) this.getWidget();
         this.lastValue = Integer.toString(blockEntity.getMotorSpeedMultiplier());
         this.editBox.setValue(this.lastValue);
-        this.editBox.setFilter(value -> value.isEmpty() || isValidMultiplier(value));
         this.editBox.setMaxLength(3);
         this.editBox.setBordered(false);
         this.editBox.setTextColor(0xFF72E567);

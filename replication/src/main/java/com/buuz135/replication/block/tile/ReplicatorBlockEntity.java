@@ -90,7 +90,6 @@ public class ReplicatorBlockEntity extends ReplicationMachine<ReplicatorBlockEnt
 
             @Override
             public void setFilter(int slot, ItemStack stack) {
-                super.setFilter(slot, stack.getItem().getDefaultInstance());
             }
 
             @Override

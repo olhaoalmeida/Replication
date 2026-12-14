@@ -91,7 +91,7 @@ public class ReplicatorRenderer implements BlockEntityRenderer<ReplicatorBlockEn
         }
         poseStack.translate(0, -ReplicatorBlockEntity.LOWER_PROGRESS + ReplicatorBlockEntity.LOWER_PROGRESS * state.progress - 0.001F, 0);
         if (plate != null) {
-            submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockSheet(), List.of(plate), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
+            submitNodeCollector.submitBlockModel(poseStack, Sheets.cutoutBlockItemSheet(), List.of(plate), BlockModelRenderState.EMPTY_TINTS, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
         }
         if (!state.item.isEmpty()) {
             poseStack.translate(0.5F, 0.56F, 0.45F);

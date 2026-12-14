@@ -27,7 +27,6 @@ public class MatterTankPriorityAddon extends WidgetScreenAddon {
         this.editBox = (EditBox) this.getWidget();
         this.lastValue = Integer.toString(blockEntity.getPriority());
         this.editBox.setValue(this.lastValue);
-        this.editBox.setFilter(value -> value.isEmpty() || value.equals("-") || isInteger(value));
         this.editBox.setMaxLength(6);
         this.editBox.setBordered(false);
         this.editBox.setTextColor(0xFF72E567);
