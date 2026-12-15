@@ -20,7 +20,7 @@ jobs:
           chmod +x gradlew
           mkdir -p titanium/run replication/run && echo "eula=true" | tee titanium/run/eula.txt > replication/run/eula.txt
           rm -f in.fifo; mkfifo in.fifo
-          (./gradlew --no-daemon :titanium:runServer < in.fifo > boot.log 2>&1 &) ; exec 3> in.fifo
+          (./gradlew --no-daemon :replication:runServer < in.fifo > boot.log 2>&1 &) ; exec 3> in.fifo
           for i in $(seq 1 100); do
             if grep -q 'Done (' boot.log || grep -q 'BUILD FAILED' boot.log; then break; fi
             sleep 10
