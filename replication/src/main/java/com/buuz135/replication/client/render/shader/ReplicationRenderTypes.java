@@ -28,14 +28,12 @@ public final class ReplicationRenderTypes {
     }
 
     private static RenderPipeline createPipeline(String name, BlendFunction blendFunction) {
-        return RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET, RenderPipelines.GLOBALS_SNIPPET)
+        return RenderPipeline.builder(RenderPipelines.MATRICES_FOG_SNIPPET, RenderPipelines.GLOBALS_SNIPPET, RenderPipelines.ENTITY_SNIPPET)
                 .withLocation(Identifier.fromNamespaceAndPath(Replication.MOD_ID, "pipeline/" + name))
                 .withVertexShader(SHADER)
                 .withFragmentShader(SHADER)
-                .withSampler("Sampler0")
                 .withColorTargetState(new ColorTargetState(blendFunction))
                 .withCull(false)
-                .withVertexFormat(DefaultVertexFormat.ENTITY, VertexFormat.Mode.QUADS)
                 .withDepthStencilState(DepthStencilState.DEFAULT)
                 .build();
     }
