@@ -1,3 +1,2 @@
-renderpearl/api/vertex/.*Mode
-renderpearl/api/vertex/VertexFormat
-renderpearl/api/.*Sampler
+PayloadHandlersEvent
+ClientPayloadContext

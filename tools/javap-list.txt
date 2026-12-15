@@ -1,4 +1,1 @@
-com.mojang.renderpearl.api.pipeline.RenderPipeline$Builder
-com.mojang.renderpearl.api.vertex.VertexFormat
-com.mojang.renderpearl.api.pipeline.DepthStencilState
-com.mojang.renderpearl.api.pipeline.ColorTargetState
+net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent
