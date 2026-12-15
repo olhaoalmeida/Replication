@@ -1,0 +1,7 @@
+=== net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent
+Compiled from "RegisterClientPayloadHandlersEvent.java"
+public class net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent extends net.neoforged.bus.api.Event implements net.neoforged.fml.event.IModBusEvent {
+  public net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent();
+  public <T extends net.minecraft.network.protocol.common.custom.CustomPacketPayload> void register(net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type<T>, net.neoforged.neoforge.network.handling.IPayloadHandler<T>);
+  public <T extends net.minecraft.network.protocol.common.custom.CustomPacketPayload> void register(net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type<T>, net.neoforged.neoforge.network.registration.HandlerThread, net.neoforged.neoforge.network.handling.IPayloadHandler<T>);
+}
