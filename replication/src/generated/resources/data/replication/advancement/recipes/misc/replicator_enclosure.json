@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:replicator_enclosure"
+        "recipes": [
+          "replication:replicator_enclosure"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:matter_blueprint"
+        "recipes": [
+          "replication:matter_blueprint"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

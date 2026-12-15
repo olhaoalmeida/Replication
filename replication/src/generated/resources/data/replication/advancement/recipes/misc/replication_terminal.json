@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:replication_terminal"
+        "recipes": [
+          "replication:replication_terminal"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:matter_network_pipe"
+        "recipes": [
+          "replication:matter_network_pipe"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

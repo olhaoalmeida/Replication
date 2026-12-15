@@ -13,7 +13,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:blasting_raw_replica"
+        "recipes": [
+          "replication:blasting_raw_replica"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

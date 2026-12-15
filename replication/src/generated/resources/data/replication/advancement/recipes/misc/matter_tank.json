@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:matter_tank"
+        "recipes": [
+          "replication:matter_tank"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

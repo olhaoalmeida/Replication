@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:identification_chamber"
+        "recipes": [
+          "replication:identification_chamber"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

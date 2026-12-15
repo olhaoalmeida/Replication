@@ -13,7 +13,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:replica_ingot"
+        "recipes": [
+          "replication:replica_ingot"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

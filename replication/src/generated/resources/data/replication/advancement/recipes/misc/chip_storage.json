@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:chip_storage"
+        "recipes": [
+          "replication:chip_storage"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }

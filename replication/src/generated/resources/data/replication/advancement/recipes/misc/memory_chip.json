@@ -19,7 +19,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "replication:memory_chip"
+        "recipes": [
+          "replication:memory_chip"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }
