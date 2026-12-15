@@ -111,7 +111,7 @@ public class ReplicationCommand {
                 tag.put("Item", ItemStackSerialization.save(context.getSource().registryAccess(), mainStack));
                 tag.putDouble("Progress", context.getArgument("progress", Double.class));
                 blueprint.set(ReplicationAttachments.BLUEPRINT, tag);
-                { var giveTo = context.getSource().getPlayerOrException(); if (!giveTo.getInventory().add(blueprint)) giveTo.drop(blueprint, false); }
+                { var giveTo = context.getSource().getPlayerOrException(); if (!giveTo.getInventory().add(blueprint)) giveTo.spawnAtLocation((net.minecraft.server.level.ServerLevel) giveTo.level(), blueprint); }
             }
         } catch (CommandSyntaxException e) {
             throw new RuntimeException(e);

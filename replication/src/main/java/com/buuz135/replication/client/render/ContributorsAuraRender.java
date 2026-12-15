@@ -65,8 +65,7 @@ public class ContributorsAuraRender extends RenderLayer<AvatarRenderState, Playe
                 OverlayTexture.NO_OVERLAY,
                 0xCCFFFFFF,
                 null,
-                state.outlineColor,
-                null
+                state.outlineColor
         );
     }
 }
