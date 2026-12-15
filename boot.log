@@ -1,0 +1,205 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/home/runner/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :titanium
+Creating Minecraft artifacts without recompilation.
+
+> Configure project :replication
+Creating Minecraft artifacts without recompilation.
+
+> Task :replication:createMinecraftArtifacts
+Loaded 135 artifacts from /home/runner/work/Replication/Replication/replication/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadManifest[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.52s
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
+[1m*** Started working on [4mpreProcessJar[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+Total runtime: 2.12s
+
+
+> Task :titanium:createMinecraftArtifacts
+Loaded 135 artifacts from /home/runner/work/Replication/Replication/titanium/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadManifest[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.25s
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.03s
+[1m*** Started working on [4mpreProcessJar[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+Total runtime: 0.81s
+
+
+> Task :titanium:compileJava
+/home/runner/work/Replication/Replication/titanium/src/main/java/com/hrznstudio/titanium/_impl/test/tile/MachineTestTile.java:66: warning: [removal] STORAGE_BLOCKS in Items has been deprecated and marked for removal
+                return filter.is(Tags.Items.STORAGE_BLOCKS);
+                                           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :replication:compileJava
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/DisintegratorBlock.java:92: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+                .define('G', DataIngredients.tag(Tags.Items.GLASS_BLOCKS))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ReplicationTerminalBlock.java:91: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('P', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ChipStorageBlock.java:95: warning: [removal] CHESTS_WOODEN in Items has been deprecated and marked for removal
+                .define('C', DataIngredients.tag(Tags.Items.CHESTS_WOODEN))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/IdentificationChamberBlock.java:96: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('R', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterTankBlock.java:115: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+                .define('G', DataIngredients.tag(Tags.Items.GLASS_BLOCKS))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterPipeBlock.java:182: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('P', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+6 warnings
+
+> Task :replication:processResources
+> Task :replication:classes
+
+> Task :replication:downloadAssets
+Loaded 135 artifacts from /home/runner/work/Replication/Replication/replication/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
+Downloading asset index 34
+Using Minecraft asset root: /home/runner/.gradle/caches/neoformruntime/assets
+  ↓ https://piston-meta.mojang.com/v1/packages/0e12c746b66ffa00caa857e5fefe7687857f1fde/34.json
+
+> Task :replication:prepareServerRun
+> Task :titanium:processResources
+> Task :titanium:classes
+> Task :titanium:jarJar NO-SOURCE
+> Task :titanium:jar
+
+> Task :replication:runServer
+2026-12-15T04:24:46.655718872Z main WARN Advanced terminal features are not available in this environment
+[04:24:46] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 92ms
+[04:24:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in DEV)
+[04:24:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /home/runner/work/Replication/Replication/replication/run
+[04:24:46] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 99) in 15ms
+[04:24:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[04:24:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/12.0.17/839a0248253c0799f3816070abf5e2949383b45a/loader-12.0.17.jar
+[04:24:46] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/12.0.17/acee53efe1ca73e298f81588531767142d210370/earlydisplay-12.0.17.jar
+[04:24:46] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[04:24:46] [main/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[04:24:47] [main/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates replication%%/home/runner/work/Replication/Replication/replication/build/classes/java/main:replication%%/home/runner/work/Replication/Replication/replication/build/resources/main:titanium%%/home/runner/work/Replication/Replication/titanium/build/classes/java/main:titanium%%/home/runner/work/Replication/Replication/titanium/build/resources/main from env
+[04:24:47] [main/INFO] [ne.ne.fm.lo.UniqueModListBuilder/]: Found 2 mod files for modid titanium, selecting titanium-0.1.jar as it is the most recent based on version data:
+	0.1 from titanium-0.1.jar
+	0.0NONE from main
+[04:24:47] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[04:24:47] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.119 (neoforge)
+		Replication 0.0NONE (replication)
+		Titanium 0.1 (titanium)
+[04:24:47] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=SERVER
+[04:24:47] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[04:24:47] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.3.0.119/cf486f9b1110cd26e841a9c94743212017c74fb4/neoforge-26.3.0.119-universal.jar > net.neoforged.neoforge-coremods-26.3.0.119.jar
+[04:24:47] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - minecraft (composite(filtered(jar(/home/runner/work/Replication/Replication/replication/build/moddev/artifacts/minecraft-patched-26.3.0.119.jar)), filtered(jar(/home/runner/work/Replication/Replication/replication/build/moddev/artifacts/minecraft-patched-26.3.0.119.jar))))
+ - mixinextras.neoforge (jar(/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.3.0.119/cf486f9b1110cd26e841a9c94743212017c74fb4/neoforge-26.3.0.119-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(/home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.3.0.119/cf486f9b1110cd26e841a9c94743212017c74fb4/neoforge-26.3.0.119-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - replication (composite(folder(/home/runner/work/Replication/Replication/replication/build/classes/java/main), folder(/home/runner/work/Replication/Replication/replication/build/resources/main)))
+ - titanium (jar(/home/runner/work/Replication/Replication/titanium/build/libs/titanium-0.1.jar))
+[04:24:47] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 23ms
+[04:24:48] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, time] and [time, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, timemarker] and [time, set, time] with inputs: [012]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, time] and [time, of, clock, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[04:24:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, timemarker] and [time, of, clock, set, time] with inputs: [012]
+[04:24:53] [modloading-worker-0/INFO] [PluginManager/]: Scanning classes for replication
+[04:24:53] [modloading-worker-1/INFO] [PluginManager/]: Scanning classes for titanium
+[04:24:53] [modloading-worker-2/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.3.0.119, for MC 26.3
+[04:24:54] [modloading-worker-0/INFO] [ne.ne.ne.co.VersionChecker/]: No mods enabled for version check
+[04:24:54] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+java.nio.file.NoSuchFileException: server.properties
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:213) ~[?:?] {}
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:244) ~[?:?] {}
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:357) ~[?:?] {}
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:399) ~[?:?] {}
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:371) ~[?:?] {}
+	at java.base/java.nio.file.Files.newInputStream(Files.java:154) ~[?:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.dedicated.Settings.loadFromFile(Settings.java:36) [minecraft-patched-26.3.0.119.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.dedicated.DedicatedServerProperties.fromFile(DedicatedServerProperties.java:159) [minecraft-patched-26.3.0.119.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.dedicated.DedicatedServerSettings.<init>(DedicatedServerSettings.java:12) [minecraft-patched-26.3.0.119.jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:122) [minecraft-patched-26.3.0.119.jar:?] {}
+	at net.neoforged.fml.startup.Server.main(Server.java:19) [loader-12.0.17.jar:12.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[04:24:54] [main/INFO] [mojang/MinecraftServicesDiscoveryService]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[04:24:54] [Worker-Main-2/INFO] [minecraft/Main]: No existing world data, creating new world
+[04:24:55] [Worker-Main-2/WARN] [minecraft/ReloadableServerRegistries]: Found loot table element validation problem in {replication:blocks/deepslate_replica_ore@minecraft:loot_table}.pools[0].entries[0]: Unreachable entry!
+[04:24:55] [Worker-Main-2/INFO] [minecraft/AdvancementTree]: Loaded 1882 advancements
+[04:24:55] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[04:24:55] [main/INFO] [Replication Calculator/]: Sorting recipes
+[04:24:55] [main/INFO] [Replication Calculator/]: Sorted 1106 Recipes in 29ms
+[04:24:55] [main/INFO] [Replication Calculator/]: Updating replication calculation
+[04:24:55] [Replication/INFO] [Replication Calculator/]: Loaded default values in 1ms
+[04:24:55] [Replication/INFO] [Replication Calculator/]: Resolved 1314 values in 53ms
+[04:24:56] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 26.3
+[04:24:56] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[04:24:56] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[04:24:56] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[04:24:56] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[04:24:56] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[04:24:56] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[04:24:56] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[04:24:56] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[04:24:56] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[04:24:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Selecting global world spawn...
+[04:24:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 0 persistent chunks...
+[04:24:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 100%
+[04:24:58] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 2381 ms
+[04:24:58] [Server thread/INFO] [minecraft/DedicatedServer]: Done (2.594s)! For help, type "help"
+[04:24:58] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:24:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[04:24:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:24:59] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
