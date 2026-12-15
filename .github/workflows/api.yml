@@ -27,10 +27,13 @@ jobs:
           while read c; do echo "=== $c" >> api.txt; javap -p -cp "$CP" "$c" >> api.txt 2>&1 || true; done < tools/javap-list.txt
                     for j in $(find . ~/.gradle -name '*.jar' 2>/dev/null | grep -iE 'minecraft|neoforge'); do unzip -l $j 2>/dev/null | awk '{print $4}' | grep -E "$(paste -sd'|' tools/find-classes.txt)" | sed "s|^|$(basename $j): |"; done > found.txt || true
           wc -l api.txt
+          SJ=$(find . ~/.gradle -name 'neoforge-*-sources.jar' | head -1)
+          : > src.txt
+          for f in net/neoforged/neoforge/network/registration/PayloadRegistrar.java net/neoforged/neoforge/network/registration/NetworkPayloadSetup.java net/neoforged/neoforge/network/registration/NetworkRegistry.java; do echo "=== $f" >> src.txt; unzip -p $SJ $f >> src.txt 2>&1 || true; done
       - name: Publicar
         run: |
           git config user.name ci; git config user.email ci@x
           git checkout --orphan ci-api
           git rm -rf -q --cached . >/dev/null
-          git add -f api.txt gen.log jars.txt found.txt
+          git add -f api.txt gen.log jars.txt found.txt src.txt
           git commit -qm "ci api" && git push -f origin ci-api
