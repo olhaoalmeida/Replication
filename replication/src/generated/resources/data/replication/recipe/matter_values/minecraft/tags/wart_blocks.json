@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "minecraft:wart_blocks"
+      }
+    }
+  ],
   "type": "replication:matter_value",
   "input": "#minecraft:wart_blocks",
   "matter": [
