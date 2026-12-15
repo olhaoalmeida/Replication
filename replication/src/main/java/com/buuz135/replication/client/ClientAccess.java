@@ -42,7 +42,7 @@ public final class ClientAccess {
         var toast = new MatterCalculationStatusToast(new ItemStack(ReplicationRegistry.Blocks.REPLICATOR.getBlock()),
                 Component.translatable("replication.toast_title").withStyle(style -> style.withBold(true).withColor(0xff72e567)),
                 subtext, false);
-        Minecraft.getInstance().getToastManager().addToast(toast);
+        Minecraft.getInstance().gui.toastManager().addToast(toast);
         new Thread(() -> {
             try {
                 Thread.sleep(5 * 1000);
