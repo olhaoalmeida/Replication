@@ -1,0 +1,129 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/home/runner/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :titanium
+Creating Minecraft artifacts without recompilation.
+
+> Configure project :replication
+Creating Minecraft artifacts without recompilation.
+
+> Task :replication:createMinecraftArtifacts
+Loaded 135 artifacts from /home/runner/work/Replication/Replication/replication/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadManifest[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.55s
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.04s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.04s
+[1m*** Started working on [4mpreProcessJar[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+Total runtime: 1.93s
+
+
+> Task :titanium:createMinecraftArtifacts
+Loaded 135 artifacts from /home/runner/work/Replication/Replication/titanium/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadManifest[23;0m[23;0m
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ [1m[92m✓[23;0m Completed [4mdownloadManifest[23;0m in 0.29s
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.00s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.04s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.04s
+[1m*** Started working on [4mpreProcessJar[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mpreProcessJar[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+Total runtime: 1.01s
+
+
+> Task :titanium:compileJava
+/home/runner/work/Replication/Replication/titanium/src/main/java/com/hrznstudio/titanium/_impl/test/tile/MachineTestTile.java:66: warning: [removal] STORAGE_BLOCKS in Items has been deprecated and marked for removal
+                return filter.is(Tags.Items.STORAGE_BLOCKS);
+                                           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :replication:compileJava
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/DisintegratorBlock.java:92: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+                .define('G', DataIngredients.tag(Tags.Items.GLASS_BLOCKS))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ReplicationTerminalBlock.java:91: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('P', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ChipStorageBlock.java:95: warning: [removal] CHESTS_WOODEN in Items has been deprecated and marked for removal
+                .define('C', DataIngredients.tag(Tags.Items.CHESTS_WOODEN))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/IdentificationChamberBlock.java:96: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('R', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterTankBlock.java:115: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+                .define('G', DataIngredients.tag(Tags.Items.GLASS_BLOCKS))
+                                                           ^
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterPipeBlock.java:182: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+                .define('P', DataIngredients.tag(Tags.Items.GLASS_PANES))
+                                                           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+6 warnings
+
+> Task :replication:processResources
+> Task :replication:classes
+> Task :replication:jarJar NO-SOURCE
+> Task :replication:jar
+> Task :replication:assemble
+> Task :replication:compileTestJava NO-SOURCE
+> Task :replication:processTestResources NO-SOURCE
+> Task :replication:testClasses UP-TO-DATE
+> Task :titanium:processResources
+> Task :titanium:classes
+> Task :titanium:jarJar NO-SOURCE
+> Task :titanium:jar
+> Task :replication:test NO-SOURCE
+> Task :replication:check UP-TO-DATE
+> Task :replication:build
+> Task :titanium:assemble
+> Task :titanium:compileTestJava NO-SOURCE
+> Task :titanium:processTestResources NO-SOURCE
+> Task :titanium:testClasses UP-TO-DATE
+> Task :titanium:test NO-SOURCE
+> Task :titanium:check UP-TO-DATE
+> Task :titanium:build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797306792278.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Replication/Replication/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 29s
+8 actionable tasks: 8 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html
+exit=0

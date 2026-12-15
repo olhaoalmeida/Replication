@@ -1,0 +1,7 @@
+/home/runner/work/Replication/Replication/titanium/src/main/java/com/hrznstudio/titanium/_impl/test/tile/MachineTestTile.java:66: warning: [removal] STORAGE_BLOCKS in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/DisintegratorBlock.java:92: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ReplicationTerminalBlock.java:91: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/ChipStorageBlock.java:95: warning: [removal] CHESTS_WOODEN in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/IdentificationChamberBlock.java:96: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterTankBlock.java:115: warning: [removal] GLASS_BLOCKS in Items has been deprecated and marked for removal
+/home/runner/work/Replication/Replication/replication/src/main/java/com/buuz135/replication/block/MatterPipeBlock.java:182: warning: [removal] GLASS_PANES in Items has been deprecated and marked for removal
